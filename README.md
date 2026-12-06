@@ -1,8 +1,7 @@
 <div align="center">
 
+<img src="assets/title.svg" width="100%" alt="Hi, I'm Asiya" />
 <img src="banner.gif" width="100%" alt="Asiya coding at her desk with her cat" />
-
-<img src="assets/title.svg" width="100%" alt="Hi, I'm Asiya — backend AI engineer" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -12,7 +11,7 @@
 
 <br/>
 
-<img src="terminal.svg" width="82%" alt="terminal: whoami, skills, motto" />
+<img src="terminal.svg" width="100%" alt="terminal: whoami, skills, motto" />
 
 <br/><br/>
 
@@ -55,12 +54,16 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-0a0d24?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/asiiyaah)
-[![X](https://img.shields.io/badge/X-0a0d24?style=for-the-badge&logo=x&logoColor=a78bfa)](https://twitter.com/asii_yaah)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0d24?style=for-the-badge&logo=linkedin&logoColor=f472b6)](https://linkedin.com/in/asiya-m-sali)
+<a href="https://github.com/asiiyaah"><img src="assets/btn-github.svg" width="32%" alt="GitHub" /></a>
+<a href="https://twitter.com/asii_yaah"><img src="assets/btn-x.svg" width="32%" alt="X" /></a>
+<a href="https://linkedin.com/in/asiya-m-sali"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn" /></a>
 
 <br/>
 
 <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+
+<br/>
+
+<img src="end-banner.gif" width="100%" alt="Asiya coding on a rooftop at night with her cat" />
 
 </div>
