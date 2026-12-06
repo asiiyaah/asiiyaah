@@ -34,6 +34,7 @@ jobs:
         continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           GITHUB_USER: asiiyaah
         run: python generate_github_stats.py
 
@@ -44,5 +45,6 @@ jobs:
           git add wakatime-stats.svg || true
           git add github-stats.svg || true
           git add top-langs.svg || true
+          git add streak.svg || true
           git diff --cached --quiet || git commit -m "chore: update profile stats"
           git push
