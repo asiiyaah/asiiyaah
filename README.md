@@ -1,8 +1,9 @@
 <div align="center">
 
+<img src="assets/title.svg" width="100%" alt="Hi, I'm Asiya" />
 <img src="banner.gif" width="100%" alt="Asiya coding at her desk with her cat" />
 
-<img src="assets/title.svg" width="100%" alt="Hi, I'm Asiya — backend AI engineer" />
+
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
