@@ -30,9 +30,18 @@ total_str = hm(data.get("total_seconds", 0))
 avg_str = "~" + hm(data.get("daily_average", 0) or 0)
 best = data.get("best_day") or {}
 best_str = best.get("date", "N/A")
-range_str = str(data.get("human_readable_range") or "ALL TIME")
-if len(range_str) > 10:
-    range_str = range_str[:10]
+# RANGE box: show "SINCE" + month/year when we know the start date, else a shortened text that fits the box
+MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
+range_label, range_str = "RANGE", str(data.get("human_readable_range") or "ALL TIME").upper()
+start = str(data.get("start") or "")
+try:
+    y, m = int(start[0:4]), int(start[5:7])
+    range_label, range_str = "TRACKING SINCE", f"{MONTHS[m - 1]} {y}"
+except (ValueError, IndexError):
+    if range_str.startswith("SINCE "):
+        range_label, range_str = "TRACKING SINCE", range_str[6:]
+while text_width(range_str, 3) > 170 and len(range_str) > 1:
+    range_str = range_str[:-1].rstrip()
 
 langs = (data.get("languages") or [])[:5]
 max_secs = langs[0]["total_seconds"] if langs else 1
@@ -50,7 +59,7 @@ body.append(pix_text_right("[ALL TIME]", W - 26, 28, 3, VIOLET))
 
 # stat boxes
 stats = [("TOTAL TIME", total_str, CYAN), ("DAILY AVG", avg_str, VIOLET),
-         ("BEST DAY", best_str, PINK), ("RANGE", range_str, CYAN)]
+         ("BEST DAY", best_str, PINK), (range_label, range_str, CYAN)]
 bw, gap, bx0, by, bh = 192, 14, 26, 70, 78
 for i, (label, value, col) in enumerate(stats):
     x = bx0 + i * (bw + gap)
