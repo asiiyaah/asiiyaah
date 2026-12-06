@@ -51,10 +51,11 @@
 <a href="https://twitter.com/asii_yaah"><img src="assets/btn-x.svg" width="32%" alt="X" /></a>
 <a href="https://linkedin.com/in/asiya-m-sali"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn" /></a>
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
-
-<br/>
 
 <img src="ending-banner.gif" width="100%" alt="Asiya coding on a rooftop at night with her cat" />
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+
+
+
 
 </div>
