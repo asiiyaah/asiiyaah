@@ -5,110 +5,110 @@
       @keyframes bar-grow { from{width:0} to{width:100%} }
     </style>
     <linearGradient id="top-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%"  stop-color="#00f5ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00f5ff" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#00f5ff" stop-opacity="0"/>
+      <stop offset="0%"   stop-color="#22d3ee"   stop-opacity="1"/>
+      <stop offset="50%"  stop-color="#a78bfa" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#f472b6"   stop-opacity="1"/>
     </linearGradient>
     
     <linearGradient id="grad-python" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#3fb950"/>
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
     </linearGradient>
     <linearGradient id="grad-typescript" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#00f5ff"/>
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
     </linearGradient>
     <linearGradient id="grad-other" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b949e" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#8b949e"/>
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f472b6"/>
     </linearGradient>
     <linearGradient id="grad-tex" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b949e" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#8b949e"/>
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
     </linearGradient>
     <linearGradient id="grad-markdown" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b949e" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#8b949e"/>
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
     </linearGradient>
   </defs>
 
-  <rect width="800" height="340" rx="12" fill="#0d1117"/>
+  <rect width="800" height="340" rx="12" fill="#0a0d24"/>
   <rect x="0" y="0" width="800" height="2" rx="1" fill="url(#top-line)"/>
 
   <!-- Title -->
-  <text x="30" y="35" font-family="Courier New,monospace" font-size="12" fill="#00f5ff" letter-spacing="3"
+  <text x="30" y="35" font-family="Courier New,monospace" font-size="12" fill="#22d3ee" letter-spacing="3"
     style="opacity:0;animation:fadeup 0.6s ease-out 0.1s both">⏱  CODING STATS</text>
-  <line x1="30" y1="42" x2="770" y2="42" stroke="#21262d" stroke-width="1"/>
+  <line x1="30" y1="42" x2="770" y2="42" stroke="#232a52" stroke-width="1"/>
 
   <!-- Stat boxes -->
   <g style="opacity:0;animation:fadeup 0.6s ease-out 0.1s both">
-    <rect x="30"  y="54" width="168" height="64" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
-    <rect x="30"  y="54" width="168" height="2"  rx="1" fill="#00f5ff" opacity="0.6"/>
-    <text x="114" y="90" text-anchor="middle" font-family="Courier New,monospace" font-size="22" font-weight="bold" fill="#00f5ff" style="filter:drop-shadow(0 0 8px #00f5ff66)">309h 33m</text>
+    <rect x="30"  y="54" width="168" height="64" rx="8" fill="#0a0d24" stroke="#232a52" stroke-width="1"/>
+    <rect x="30"  y="54" width="168" height="2"  rx="1" fill="#22d3ee" opacity="0.6"/>
+    <text x="114" y="90" text-anchor="middle" font-family="Courier New,monospace" font-size="22" font-weight="bold" fill="#22d3ee" style="filter:drop-shadow(0 0 8px #22d3ee66)">309h 33m</text>
     <text x="114" y="107" text-anchor="middle" font-family="Courier New,monospace" font-size="9" fill="#8b949e" letter-spacing="2">TOTAL TIME CODED</text>
   </g>
   <g style="opacity:0;animation:fadeup 0.6s ease-out 0.3s both">
-    <rect x="214" y="54" width="168" height="64" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
-    <rect x="214" y="54" width="168" height="2"  rx="1" fill="#3fb950" opacity="0.6"/>
-    <text x="298" y="90" text-anchor="middle" font-family="Courier New,monospace" font-size="22" font-weight="bold" fill="#3fb950" style="filter:drop-shadow(0 0 8px #3fb95066)">~1h 50m</text>
+    <rect x="214" y="54" width="168" height="64" rx="8" fill="#0a0d24" stroke="#232a52" stroke-width="1"/>
+    <rect x="214" y="54" width="168" height="2"  rx="1" fill="#a78bfa" opacity="0.6"/>
+    <text x="298" y="90" text-anchor="middle" font-family="Courier New,monospace" font-size="22" font-weight="bold" fill="#a78bfa" style="filter:drop-shadow(0 0 8px #a78bfa66)">~1h 50m</text>
     <text x="298" y="107" text-anchor="middle" font-family="Courier New,monospace" font-size="9" fill="#8b949e" letter-spacing="2">DAILY AVERAGE</text>
   </g>
   <g style="opacity:0;animation:fadeup 0.6s ease-out 0.5s both">
-    <rect x="398" y="54" width="168" height="64" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
-    <rect x="398" y="54" width="168" height="2"  rx="1" fill="#e3b341" opacity="0.6"/>
-    <text x="482" y="90" text-anchor="middle" font-family="Courier New,monospace" font-size="22" font-weight="bold" fill="#e3b341" style="filter:drop-shadow(0 0 8px #e3b34166)">2026-11-29</text>
+    <rect x="398" y="54" width="168" height="64" rx="8" fill="#0a0d24" stroke="#232a52" stroke-width="1"/>
+    <rect x="398" y="54" width="168" height="2"  rx="1" fill="#f472b6" opacity="0.6"/>
+    <text x="482" y="90" text-anchor="middle" font-family="Courier New,monospace" font-size="22" font-weight="bold" fill="#f472b6" style="filter:drop-shadow(0 0 8px #f472b666)">2026-11-29</text>
     <text x="482" y="107" text-anchor="middle" font-family="Courier New,monospace" font-size="9" fill="#8b949e" letter-spacing="2">BEST DAY</text>
   </g>
   <g style="opacity:0;animation:fadeup 0.6s ease-out 0.7s both">
-    <rect x="582" y="54" width="188" height="64" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
-    <rect x="582" y="54" width="188" height="2"  rx="1" fill="#a78bfa" opacity="0.6"/>
-    <text x="676" y="90" text-anchor="middle" font-family="Courier New,monospace" font-size="22" font-weight="bold" fill="#a78bfa" style="filter:drop-shadow(0 0 8px #a78bfa66)">since Feb 6 2026</text>
+    <rect x="582" y="54" width="188" height="64" rx="8" fill="#0a0d24" stroke="#232a52" stroke-width="1"/>
+    <rect x="582" y="54" width="188" height="2"  rx="1" fill="#22d3ee" opacity="0.6"/>
+    <text x="676" y="90" text-anchor="middle" font-family="Courier New,monospace" font-size="22" font-weight="bold" fill="#22d3ee" style="filter:drop-shadow(0 0 8px #22d3ee66)">since Feb 6 2026</text>
     <text x="676" y="107" text-anchor="middle" font-family="Courier New,monospace" font-size="9" fill="#8b949e" letter-spacing="2">RANGE</text>
   </g>
 
-  <line x1="30" y1="136" x2="770" y2="136" stroke="#21262d" stroke-width="1"/>
-  <text x="30" y="157" font-family="Courier New,monospace" font-size="10" fill="#00f5ff" letter-spacing="3"
+  <line x1="30" y1="136" x2="770" y2="136" stroke="#232a52" stroke-width="1"/>
+  <text x="30" y="157" font-family="Courier New,monospace" font-size="10" fill="#22d3ee" letter-spacing="3"
     style="opacity:0;animation:fadeup 0.6s ease-out 0.2s both">LANGUAGES</text>
 
   
   <g style="opacity:0;animation:fadeup 0.6s ease-out 0.3s both">
-    <circle cx="42" cy="178" r="4" fill="#3fb950" style="filter:drop-shadow(0 0 4px #3fb950)"/>
+    <circle cx="42" cy="178" r="4" fill="#22d3ee" style="filter:drop-shadow(0 0 4px #22d3ee)"/>
     <text x="58"  y="182" font-family="Courier New,monospace" font-size="12" fill="#8b949e">Python</text>
     <text x="148" y="182" font-family="Courier New,monospace" font-size="12" fill="#e6edf3" font-weight="bold">105h 31m</text>
-    <rect x="240" y="172" width="320" height="10" rx="5" fill="#161b22"/>
+    <rect x="240" y="172" width="320" height="10" rx="5" fill="#141a3a"/>
     <rect x="240" y="172" width="320" height="10" rx="5" fill="url(#grad-python)" style="animation:bar-grow 1.2s cubic-bezier(.4,0,.2,1) 0.3s both"/>
-    <text x="572" y="182" font-family="Courier New,monospace" font-size="11" fill="#00f5ff">30.59%</text>
+    <text x="572" y="182" font-family="Courier New,monospace" font-size="11" fill="#a78bfa">30.59%</text>
   </g>
   <g style="opacity:0;animation:fadeup 0.6s ease-out 0.44999999999999996s both">
-    <circle cx="42" cy="210" r="4" fill="#00f5ff" style="filter:drop-shadow(0 0 4px #00f5ff)"/>
+    <circle cx="42" cy="210" r="4" fill="#a78bfa" style="filter:drop-shadow(0 0 4px #a78bfa)"/>
     <text x="58"  y="214" font-family="Courier New,monospace" font-size="12" fill="#8b949e">TypeScript</text>
     <text x="148" y="214" font-family="Courier New,monospace" font-size="12" fill="#e6edf3" font-weight="bold">89h 18m</text>
-    <rect x="240" y="204" width="320" height="10" rx="5" fill="#161b22"/>
+    <rect x="240" y="204" width="320" height="10" rx="5" fill="#141a3a"/>
     <rect x="240" y="204" width="270" height="10" rx="5" fill="url(#grad-typescript)" style="animation:bar-grow 1.2s cubic-bezier(.4,0,.2,1) 0.44999999999999996s both"/>
-    <text x="572" y="214" font-family="Courier New,monospace" font-size="11" fill="#00f5ff">25.89%</text>
+    <text x="572" y="214" font-family="Courier New,monospace" font-size="11" fill="#a78bfa">25.89%</text>
   </g>
   <g style="opacity:0;animation:fadeup 0.6s ease-out 0.6s both">
-    <circle cx="42" cy="242" r="4" fill="#8b949e" style="filter:drop-shadow(0 0 4px #8b949e)"/>
+    <circle cx="42" cy="242" r="4" fill="#f472b6" style="filter:drop-shadow(0 0 4px #f472b6)"/>
     <text x="58"  y="246" font-family="Courier New,monospace" font-size="12" fill="#8b949e">Other</text>
     <text x="148" y="246" font-family="Courier New,monospace" font-size="12" fill="#e6edf3" font-weight="bold">35h 26m</text>
-    <rect x="240" y="236" width="320" height="10" rx="5" fill="#161b22"/>
+    <rect x="240" y="236" width="320" height="10" rx="5" fill="#141a3a"/>
     <rect x="240" y="236" width="107" height="10" rx="5" fill="url(#grad-other)" style="animation:bar-grow 1.2s cubic-bezier(.4,0,.2,1) 0.6s both"/>
-    <text x="572" y="246" font-family="Courier New,monospace" font-size="11" fill="#00f5ff">10.27%</text>
+    <text x="572" y="246" font-family="Courier New,monospace" font-size="11" fill="#a78bfa">10.27%</text>
   </g>
   <g style="opacity:0;animation:fadeup 0.6s ease-out 0.75s both">
-    <circle cx="42" cy="274" r="4" fill="#8b949e" style="filter:drop-shadow(0 0 4px #8b949e)"/>
+    <circle cx="42" cy="274" r="4" fill="#22d3ee" style="filter:drop-shadow(0 0 4px #22d3ee)"/>
     <text x="58"  y="278" font-family="Courier New,monospace" font-size="12" fill="#8b949e">TeX</text>
     <text x="148" y="278" font-family="Courier New,monospace" font-size="12" fill="#e6edf3" font-weight="bold">21h 3m</text>
-    <rect x="240" y="268" width="320" height="10" rx="5" fill="#161b22"/>
+    <rect x="240" y="268" width="320" height="10" rx="5" fill="#141a3a"/>
     <rect x="240" y="268" width="63" height="10" rx="5" fill="url(#grad-tex)" style="animation:bar-grow 1.2s cubic-bezier(.4,0,.2,1) 0.75s both"/>
-    <text x="572" y="278" font-family="Courier New,monospace" font-size="11" fill="#00f5ff">6.10%</text>
+    <text x="572" y="278" font-family="Courier New,monospace" font-size="11" fill="#a78bfa">6.10%</text>
   </g>
   <g style="opacity:0;animation:fadeup 0.6s ease-out 0.8999999999999999s both">
-    <circle cx="42" cy="306" r="4" fill="#8b949e" style="filter:drop-shadow(0 0 4px #8b949e)"/>
+    <circle cx="42" cy="306" r="4" fill="#a78bfa" style="filter:drop-shadow(0 0 4px #a78bfa)"/>
     <text x="58"  y="310" font-family="Courier New,monospace" font-size="12" fill="#8b949e">Markdown</text>
     <text x="148" y="310" font-family="Courier New,monospace" font-size="12" fill="#e6edf3" font-weight="bold">20h 36m</text>
-    <rect x="240" y="300" width="320" height="10" rx="5" fill="#161b22"/>
+    <rect x="240" y="300" width="320" height="10" rx="5" fill="#141a3a"/>
     <rect x="240" y="300" width="62" height="10" rx="5" fill="url(#grad-markdown)" style="animation:bar-grow 1.2s cubic-bezier(.4,0,.2,1) 0.8999999999999999s both"/>
-    <text x="572" y="310" font-family="Courier New,monospace" font-size="11" fill="#00f5ff">5.97%</text>
+    <text x="572" y="310" font-family="Courier New,monospace" font-size="11" fill="#a78bfa">5.97%</text>
   </g>
 </svg>
