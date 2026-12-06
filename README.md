@@ -55,6 +55,6 @@
 
 <br/>
 
-<img src="end-banner.gif" width="100%" alt="Asiya coding on a rooftop at night with her cat" />
+<img src="ending-banner.gif" width="100%" alt="Asiya coding on a rooftop at night with her cat" />
 
 </div>
