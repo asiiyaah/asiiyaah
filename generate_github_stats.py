@@ -2,7 +2,7 @@ import math
 import os
 import sys
 from collections import defaultdict
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 import requests
 
@@ -13,16 +13,21 @@ USER = os.environ.get("GITHUB_USER") or os.environ.get("GITHUB_REPOSITORY_OWNER"
 # PROFILE_TOKEN (optional personal token) lets private contributions count; otherwise the Action token is used
 TOKEN = os.environ.get("PROFILE_TOKEN") or os.environ.get("GITHUB_TOKEN")
 
+# Set INCLUDE_FORKS=1 (env var / workflow) to also count stars and languages from forked repos.
+# The REPOSITORIES number always includes forks so it matches the count on your profile.
+INCLUDE_FORKS = os.environ.get("INCLUDE_FORKS", "").lower() in ("1", "true", "yes")
+
+# $isFork: false -> only non-forks, null -> no filter (forks included)
 QUERY = """
-query($login: String!) {
+query($login: String!, $isFork: Boolean) {
   user(login: $login) {
     followers { totalCount }
     pullRequests { totalCount }
     issues { totalCount }
     contributionsCollection { totalCommitContributions }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false,
+    allRepos: repositories(ownerAffiliations: OWNER) { totalCount }
+    repositories(first: 100, ownerAffiliations: OWNER, isFork: $isFork,
                  orderBy: {field: STARGAZERS, direction: DESC}) {
-      totalCount
       nodes {
         stargazerCount
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
@@ -37,7 +42,8 @@ query($login: String!) {
 
 def fetch():
     r = requests.post("https://api.github.com/graphql",
-                      json={"query": QUERY, "variables": {"login": USER}},
+                      json={"query": QUERY,
+                            "variables": {"login": USER, "isFork": None if INCLUDE_FORKS else False}},
                       headers={"Authorization": f"Bearer {TOKEN}"}, timeout=60)
     payload = r.json()
     if "errors" in payload or not (payload.get("data") or {}).get("user"):
@@ -53,7 +59,7 @@ def fetch():
         "commits": u["contributionsCollection"]["totalCommitContributions"],
         "prs": u["pullRequests"]["totalCount"],
         "issues": u["issues"]["totalCount"],
-        "repos": u["repositories"]["totalCount"],
+        "repos": u["allRepos"]["totalCount"],  # all owned repos, forks included (matches the profile)
         "followers": u["followers"]["totalCount"],
         "langs": sorted(langs.items(), key=lambda kv: kv[1], reverse=True),
     }
@@ -124,15 +130,14 @@ def _gql(query, variables):
 
 def fetch_streak():
     """Walk the contribution calendar year by year since the account was created."""
-    today = date.today()
+    now = datetime.now(timezone.utc).replace(tzinfo=None)
+    today = now.date()
     created = None
     days = {}
-    start = date(today.year, 1, 1)
-    first = True
     y = today.year
     while True:
         frm = datetime(y, 1, 1)
-        to = min(datetime(y, 12, 31, 23, 59, 59), datetime.utcnow())
+        to = min(datetime(y, 12, 31, 23, 59, 59), now)
         u = _gql(CAL_QUERY, {"login": USER, "from": frm.strftime("%Y-%m-%dT%H:%M:%SZ"),
                              "to": to.strftime("%Y-%m-%dT%H:%M:%SZ")})
         if created is None:
@@ -234,7 +239,7 @@ def main():
         f.write(render_stats(d))
     with open("top-langs.svg", "w") as f:
         f.write(render_langs(d))
-    print("github-stats.svg and top-langs.svg generated for", USER)
+    print("github-stats.svg and top-langs.svg generated for", USER, "-", d)
     try:
         with open("streak.svg", "w") as f:
             f.write(render_streak(fetch_streak()))
