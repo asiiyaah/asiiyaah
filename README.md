@@ -40,25 +40,16 @@
 
 <img src="wakatime-stats.svg" width="100%" alt="WakaTime stats" />
 
-<br/>
-
-<img src="scene.gif" width="700" alt="cat napping on the laptop while Asiya codes" />
-
-<br/>
-
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <br/>
 
 <img src="assets/h-connect.svg" width="100%" alt="Connect" />
 
-<br/>
 
 <a href="https://github.com/asiiyaah"><img src="assets/btn-github.svg" width="32%" alt="GitHub" /></a>
 <a href="https://twitter.com/asii_yaah"><img src="assets/btn-x.svg" width="32%" alt="X" /></a>
 <a href="https://linkedin.com/in/asiya-m-sali"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn" /></a>
-
-<br/>
 
 <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
 
