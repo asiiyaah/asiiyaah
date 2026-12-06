@@ -1,9 +1,8 @@
 <div align="center">
 
-<img src="assets/title.svg" width="100%" alt="Hi, I'm Asiya" />
 <img src="banner.gif" width="100%" alt="Asiya coding at her desk with her cat" />
 
-
+<img src="assets/title.svg" width="100%" alt="Hi, I'm Asiya — backend AI engineer" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -15,6 +14,7 @@
 
 <img src="terminal.svg" width="82%" alt="terminal: whoami, skills, motto" />
 
+<br/><br/>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -27,7 +27,7 @@
 <img width="49%" src="github-stats.svg" alt="GitHub stats" />
 <img width="49%" src="top-langs.svg" alt="Top languages" />
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=asiiyaah&hide_border=true&background=0a0d24&stroke=a78bfa33&ring=f472b6&fire=22d3ee&currStreakNum=e2e8f0&currStreakLabel=f472b6&sideNums=e2e8f0&sideLabels=a78bfa&dates=94a3b8" alt="GitHub streak" />
+<img width="100%" src="streak.svg" alt="GitHub streak" />
 
 <br/>
 
@@ -43,7 +43,7 @@
 
 <br/>
 
-<img src="cat-knocks-mug.svg" width="700" alt="white cat knocking off mug" />
+<img src="scene.gif" width="700" alt="cat napping on the laptop while Asiya codes" />
 
 <br/>
 
