@@ -1,11 +1,21 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:a78bfa,100:f472b6&height=140&section=header&text=Hi,%20I'm%20Asiya&fontSize=38&fontColor=0a0d24&fontAlignY=38&animation=fadeIn" width="100%"/>
+
+<img src="banner.gif" width="100%" alt="Asiya coding at her desk with her cat" />
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,50:a78bfa,100:f472b6&height=2&section=header" width="60%"/>
+
+<br/>
+
 ![Terminal](https://raw.githubusercontent.com/asiiyaah/asiiyaah/main/terminal.svg)
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asiiyaah&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&icon_color=00f5ff&text_color=ffffff" /> 
- <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=asiiyaah&theme=tokyonight&hide_border=true&background=0d1117&stroke=00f5ff&ring=00f5ff&fire=ff6b6b&currStreakLabel=00f5ff" /> 
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asiiyaah&show_icons=true&hide_border=true&bg_color=0a0d24&title_color=a78bfa&icon_color=f472b6&text_color=e2e8f0" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=asiiyaah&hide_border=true&background=0a0d24&stroke=a78bfa33&ring=f472b6&fire=22d3ee&currStreakNum=e2e8f0&currStreakLabel=f472b6&sideNums=e2e8f0&sideLabels=a78bfa&dates=94a3b8" />
 
 <br/>
 
@@ -13,23 +23,20 @@
 
 <br/>
 
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
-<br/>
-
-
-
 <p align="center">
   <img src="cat-knocks-mug.svg" width="700" alt="white cat knocking off mug" />
 </p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00f5ff)](https://github.com/asiiyaah)
-[![X](https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=00f5ff)](https://twitter.com/asii_yaah)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00f5ff)](https://linkedin.com/in/asiya-m-sali)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,50:a78bfa,100:f472b6&height=2&section=header" width="60%"/>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12&height=100&section=footer&animation=twinkling"/>
+[![GitHub](https://img.shields.io/badge/GitHub-0a0d24?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/asiiyaah)
+[![X](https://img.shields.io/badge/X-0a0d24?style=for-the-badge&logo=x&logoColor=a78bfa)](https://twitter.com/asii_yaah)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0d24?style=for-the-badge&logo=linkedin&logoColor=f472b6)](https://linkedin.com/in/asiya-m-sali)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,50:a78bfa,100:22d3ee&height=100&section=footer&animation=twinkling"/>
 
 </div>
