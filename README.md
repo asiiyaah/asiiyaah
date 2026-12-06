@@ -13,7 +13,7 @@
 
 <img src="terminal.svg" width="100%" alt="terminal: whoami, skills, motto" />
 
-<br/><br/>
+
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
