@@ -1,33 +1,59 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:a78bfa,100:f472b6&height=140&section=header&text=Hi,%20I'm%20Asiya&fontSize=38&fontColor=0a0d24&fontAlignY=38&animation=fadeIn" width="100%"/>
-
 <img src="banner.gif" width="100%" alt="Asiya coding at her desk with her cat" />
 
-<br/>
+<img src="assets/title.svg" width="100%" alt="Hi, I'm Asiya — backend AI engineer" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,50:a78bfa,100:f472b6&height=2&section=header" width="60%"/>
-
-<br/>
-
-![Terminal](https://raw.githubusercontent.com/asiiyaah/asiiyaah/main/terminal.svg)
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asiiyaah&show_icons=true&hide_border=true&bg_color=0a0d24&title_color=a78bfa&icon_color=f472b6&text_color=e2e8f0" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=asiiyaah&hide_border=true&background=0a0d24&stroke=a78bfa33&ring=f472b6&fire=22d3ee&currStreakNum=e2e8f0&currStreakLabel=f472b6&sideNums=e2e8f0&sideLabels=a78bfa&dates=94a3b8" />
+<img src="assets/h-about.svg" width="100%" alt="About me" />
 
 <br/>
 
-![WakaTime Stats](https://raw.githubusercontent.com/asiiyaah/asiiyaah/main/wakatime-stats.svg)
+<img src="terminal.svg" width="82%" alt="terminal: whoami, skills, motto" />
+
+<br/><br/>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <br/>
 
-<p align="center">
-  <img src="cat-knocks-mug.svg" width="700" alt="white cat knocking off mug" />
-</p>
+<img src="assets/h-stats.svg" width="100%" alt="GitHub stats" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,50:a78bfa,100:f472b6&height=2&section=header" width="60%"/>
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=asiiyaah&show_icons=true&hide_border=true&bg_color=0a0d24&title_color=a78bfa&icon_color=f472b6&text_color=e2e8f0" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asiiyaah&layout=compact&hide_border=true&bg_color=0a0d24&title_color=a78bfa&text_color=e2e8f0" alt="Top languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=asiiyaah&hide_border=true&background=0a0d24&stroke=a78bfa33&ring=f472b6&fire=22d3ee&currStreakNum=e2e8f0&currStreakLabel=f472b6&sideNums=e2e8f0&sideLabels=a78bfa&dates=94a3b8" alt="GitHub streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=asiiyaah&bg_color=0a0d24&color=e2e8f0&line=a78bfa&point=f472b6&area=true&area_color=a78bfa&hide_border=true&hide_title=true" alt="Contribution graph" />
+
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<br/>
+
+<img src="assets/h-time.svg" width="100%" alt="Coding time" />
+
+<br/>
+
+<img src="wakatime-stats.svg" width="100%" alt="WakaTime stats" />
+
+<br/>
+
+<img src="cat-knocks-mug.svg" width="700" alt="white cat knocking off mug" />
+
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<br/>
+
+<img src="assets/h-connect.svg" width="100%" alt="Connect" />
 
 <br/>
 
@@ -37,6 +63,6 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,50:a78bfa,100:22d3ee&height=100&section=footer&animation=twinkling"/>
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
 
 </div>
